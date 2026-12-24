@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_teal">#0F766E</color>
+    <color name="surface_bg">#F8FAFC</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#334155</color>
+    <color name="text_muted">#475569</color>
+    <color name="log_bg">#0F172A</color>
+    <color name="log_text">#E2E8F0</color>
+</resources>

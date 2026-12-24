@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Despliegue rtcvpn-server",
+  "description": "Generador interactivo en español para publicar rtcvpn-server en GitHub y desplegarlo en un VPS Ubuntu o Debian con systemd, Docker y verificación TURN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
